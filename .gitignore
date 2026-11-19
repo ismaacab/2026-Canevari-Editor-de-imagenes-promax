@@ -1,0 +1,6 @@
+build/
+dist/
+_pycache_/
+*.pyc
+*.spec.bak
+gta-san-andreas-abertura-oficial.mp3
