@@ -1,14 +1,14 @@
 # -*- mode: python ; coding: utf-8 -*-
 
-
 a = Analysis(
     ['editor.py'],
     pathex=[],
     binaries=[],
     datas=[
-    ('_cronica_tv_musica.mp3','.'),
-    ('vine-boom.mp3','.'),
-    ('auraa.mp3','.'),],
+        ('_cronica_tv_musica.mp3', '.'),
+        ('vine-boom.mp3', '.'),
+        ('auraa.mp3', '.'),
+    ],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -17,6 +17,7 @@ a = Analysis(
     noarchive=False,
     optimize=0,
 )
+
 pyz = PYZ(a.pure)
 
 exe = EXE(
@@ -32,7 +33,7 @@ exe = EXE(
     upx=True,
     upx_exclude=[],
     runtime_tmpdir=None,
-    console=True,
+    console=False,
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,
